@@ -1,0 +1,4 @@
+{
+  "name": "dataspex",
+  "description": "Clojure Dataspex skill — point-and-click data browser, inspect/uninspect API, atoms, taps, Datascript/Datomic/Datalevin/Datahike connections, browser extension, remote server, and custom rendering protocols (IRenderInline, IRenderDictionary, IRenderTable, IRenderSource, IRenderHiccup, IPrefersView, IDiffable)."
+}

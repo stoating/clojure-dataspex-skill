@@ -1,0 +1,16 @@
+{
+  "name": "clojure-dataspex-skill",
+  "metadata": {
+    "description": "Clojure Dataspex skill set for AI coding agents — point-and-click data browser for Clojure(Script), inspect/uninspect API, atoms, taps, Datascript/Datomic/Datalevin/Datahike connections, browser extension, remote server, and custom rendering protocols."
+  },
+  "owner": {
+    "name": "stoating"
+  },
+  "plugins": [
+    {
+      "name": "dataspex",
+      "source": "./plugins/dataspex",
+      "description": "Clojure Dataspex skill — point-and-click data browser, inspect/uninspect API, atoms, taps, Datascript/Datomic/Datalevin/Datahike connections, browser extension, remote server, and custom rendering protocols (IRenderInline, IRenderDictionary, IRenderTable, IRenderSource, IRenderHiccup, IPrefersView, IDiffable)."
+    }
+  ]
+}
